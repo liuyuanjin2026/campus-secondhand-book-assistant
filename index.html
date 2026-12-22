@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh‑CN">
+<head>
+<meta charset="UTF‑8">
+<meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+<title>校园二手书交易智能助手</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="container">
+<header class="header">
+<h1>校园二手书交易智能助手</h1>
+<p>面向在校学生，二手教材流转 · 智能问答 · 书籍推荐 · 留言情感分析</p >
+</header>
+
+<section class="qa‑box">
+<h2>一、智能问答助手</h2>
+<p>输入买卖书、价格、成色、交易相关问题获取回答</p >
+<div class="qa‑input‑row">
+<input id="qaInput" placeholder="例如：怎么买二手书？价格可以砍价吗？">
+<button id="qaBtn">提问</button>
+</div>
+<div id="qaResult" class="result‑box"></div>
+</section>
+
+<section class="book‑market">
+<h2>二、二手书市场与相似推荐</h2>
+<div class="search‑bar">
+<input id="searchInput" placeholder="搜索书名/课程/标签">
+<select id="majorSelect">
+<option value="">全部专业</option>
+<option value="人工智能">人工智能</option>
+<option value="公共基础">公共基础</option>
+</select>
+</div>
+<div id="bookList" class="book‑grid"></div>
+<div id="recommendBox" class="recommend‑wrap" style="display:none;">
+<h3>相似书籍推荐</h3>
+<div id="recommendList" class="book‑grid"></div>
+</div>
+</section>
+
+<section class="sentiment‑box">
+<h2>三、留言情感分析</h2>
+<textarea id="sentimentInput" placeholder="粘贴卖家留言进行情感判断"></textarea>
+<button id="sentimentBtn">开始分析</button>
+<div id="sentimentResult" class="result‑box"></div>
+</section>
+</div>
+<script src="./js/app.js"></script>
+</body>
+</html>
